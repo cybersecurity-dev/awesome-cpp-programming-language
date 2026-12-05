@@ -5,6 +5,83 @@
         </a>
     </p>
 
+```mermaid
+timeline
+    title C++ Programming Language Timeline
+
+    1979 : C with Classes development begins
+         : Created by Bjarne Stroustrup at Bell Labs
+         : Adds classes and stronger type checking to C
+
+    1983 : Language renamed C++
+         : Virtual functions introduced
+         : Function and operator overloading added
+         : References and const support added
+
+    1985 : First commercial C++ release
+         : The C++ Programming Language published
+         : Cfront compiler released
+
+    1989 : C++ 2.0
+         : Multiple inheritance
+         : Abstract classes
+         : Static member functions
+         : Protected members
+
+    1990 : The Annotated C++ Reference Manual
+         : Provided a foundation for standardization
+         : Commonly known as the ARM
+
+    1991 : Standard Template Library development
+         : Generic algorithms and containers
+         : Iterators unify algorithms and data structures
+
+    1998 : C++98
+         : First ISO C++ standard
+         : Templates and exceptions standardized
+         : RTTI, namespaces and STL included
+
+    2003 : C++03
+         : Defect-correction release
+         : Improved value initialization
+         : Standard clarified and stabilized
+
+    2011 : C++11
+         : Major modernization of C++
+         : Automatic type inference with auto
+         : Lambda expressions and move semantics
+         : Smart pointers, threads and constexpr
+
+    2014 : C++14
+         : Generic lambdas
+         : Return-type deduction
+         : Relaxed constexpr
+         : Binary literals
+
+    2017 : C++17
+         : Structured bindings
+         : std::optional, std::variant and std::any
+         : Filesystem library
+         : Parallel algorithms
+
+    2020 : C++20
+         : Concepts and ranges
+         : Coroutines and modules
+         : Three-way comparison
+         : Expanded constexpr support
+
+    2023 : C++23
+         : std::expected
+         : Standard-library modules
+         : Multidimensional subscript operator
+         : Expanded ranges and constexpr support
+
+    2026 : C++26 development cycle
+         : Reflection and contracts considered
+         : Library and language modernization
+         : Standardization status remains subject to ISO process
+```
+
 # **`Awesome`** [C++](https://wikipedia.org/wiki/C%2B%2B) Programming [Language](https://wikipedia.org/wiki/Category:C%2B%2B_libraries) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) 
 [**`C++11`**](https://wikipedia.org/wiki/C%2B%2B11) | [**`C++14`**](https://wikipedia.org/wiki/C%2B%2B14) | [**`C++17`**](https://wikipedia.org/wiki/C%2B%2B17) | [**`C++20`**](https://wikipedia.org/wiki/C%2B%2B20) | [**`C++23`**](https://wikipedia.org/wiki/C%2B%2B23) | [**`C++26`**](https://wikipedia.org/wiki/C%2B%2B26)| [**`C++29`**](https://wikipedia.org/wiki/C%2B%2B29)
 </div>
