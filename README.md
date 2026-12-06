@@ -1,7 +1,7 @@
 <div align="center">
     <p align="center">
         <a href="https://cppreference.com/">
-          <img width="10%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Cpp_logo.svg" />
+          <img width="7%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Cpp_logo.svg" />
         </a>
     </p>
 
@@ -950,6 +950,86 @@ Signatures of the special member functions:
 - [MSVC & GCC & Clang](https://github.com/cybersecurity-dev/PowerShell-Toolkit/#install-c-cpp) - installation step of MSVC/GCC/Clang compiler in **Windows**
 - [GCC & Clang](https://github.com/cybersecurity-dev/Bash-Toolkit/#install-c-cpp) - installation step of GCC/Clang compiler in **Linux**
 - [OnlineGDB](https://www.onlinegdb.com/) - **Online** compiler and debugger for C/C++
+
+```mermaid
+flowchart LR
+    START((Start)) ==> S1(( )) ==> S2(( )) ==> S3(( )) ==> S4(( )) ==> S5(( )) ==> HEAD{{"C++ Toolkit"}}
+
+    %% Core language
+    C1["Functions and references"] --> CORE["Core Language"] --> S1
+    C2["Classes and objects"] --> CORE
+    C3["Templates and concepts"] --> CORE
+    C4["Lambdas and ranges"] --> CORE
+    C5["constexpr programming"] --> CORE
+
+    %% Standard library
+    L1["Containers"] --> STL["Standard Library"] --> S1
+    L2["Iterators"] --> STL
+    L3["Algorithms"] --> STL
+    L4["Strings and streams"] --> STL
+    L5["Filesystem and chrono"] --> STL
+
+    %% Development tools
+    D1["Visual Studio"] --> DEV["Development Tools"] --> S2
+    D2["VS Code"] --> DEV
+    D3["CLion"] --> DEV
+    D4["GCC, Clang and MSVC"] --> DEV
+    D5["GDB and LLDB"] --> DEV
+
+    %% Memory and resource safety
+    M1["RAII"] --> MEMORY["Memory and Safety"] --> S3
+    M2["unique_ptr"] --> MEMORY
+    M3["shared_ptr and weak_ptr"] --> MEMORY
+    M4["Move semantics"] --> MEMORY
+    M5["AddressSanitizer"] --> MEMORY
+
+    %% Build and packages
+    B1["CMake"] --> BUILD["Build and Packages"] --> S4
+    B2["Ninja"] --> BUILD
+    B3["Conan"] --> BUILD
+    B4["vcpkg"] --> BUILD
+    B5["CMake Presets"] --> BUILD
+
+    %% Testing and quality
+    Q1["GoogleTest"] --> QUALITY["Testing and Quality"] --> S5
+    Q2["Catch2"] --> QUALITY
+    Q3["clang-tidy"] --> QUALITY
+    Q4["clang-format"] --> QUALITY
+    Q5["Cppcheck"] --> QUALITY
+
+    %% Delivery and performance
+    P1["GitHub Actions"] --> DELIVERY["Delivery and Performance"] --> HEAD
+    P2["Docker"] --> DELIVERY
+    P3["Google Benchmark"] --> DELIVERY
+    P4["Valgrind and perf"] --> DELIVERY
+    P5["Doxygen"] --> DELIVERY
+
+    %% Encourage alternating branch placement
+    CORE ~~~ DEV
+    DEV ~~~ BUILD
+    BUILD ~~~ DELIVERY
+
+    STL ~~~ MEMORY
+    MEMORY ~~~ QUALITY
+
+    %% Styles
+    classDef head fill:#5B21B6,color:#FFFFFF,stroke:#7C3AED,stroke-width:4px
+    classDef spine fill:#6D28D9,color:#FFFFFF,stroke:#7C3AED,stroke-width:2px
+    classDef category fill:#EDE9FE,color:#4C1D95,stroke:#8B5CF6,stroke-width:2px
+    classDef item fill:#FAFAFA,color:#212121,stroke:#9CA3AF,stroke-width:1.5px
+
+    class HEAD head
+    class START,S1,S2,S3,S4,S5 spine
+    class CORE,STL,DEV,MEMORY,BUILD,QUALITY,DELIVERY category
+    class C1,C2,C3,C4,C5,L1,L2,L3,L4,L5,D1,D2,D3,D4,D5,M1,M2,M3,M4,M5,B1,B2,B3,B4,B5,Q1,Q2,Q3,Q4,Q5,P1,P2,P3,P4,P5 item
+
+    %% Thick purple spine
+    linkStyle 0,1,2,3,4,5 stroke:#6D28D9,stroke-width:7px
+
+    %% Major category bones
+    linkStyle 7,13,19,25,31,37,43 stroke:#6D28D9,stroke-width:3px
+```
+
 
 ##
 
